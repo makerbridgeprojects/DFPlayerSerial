@@ -3,6 +3,10 @@
 An Arduino Uno R3 + DFPlayer Mini (HW-247A) project: a serial/button controller
 sketch, plus one desktop app (`DFPlayerStudio.py`) for preparing the SD card.
 
+## DFRobot attribution
+
+The Arduino sketch uses the [DFRobotDFPlayerMini library](https://github.com/DFRobot/DFRobotDFPlayerMini) developed by [DFRobot](https://github.com/DFRobot). Thanks to DFRobot for maintaining the upstream library and publishing the DFPlayer Mini documentation and examples.
+
 ## Manufacturer documentation
 
 | Hardware | Official links |
