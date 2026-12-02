@@ -3,6 +3,16 @@
 An Arduino Uno R3 + DFPlayer Mini (HW-247A) project: a serial/button controller
 sketch, plus one desktop app (`DFPlayerStudio.py`) for preparing the SD card.
 
+## Manufacturer documentation
+
+| Hardware | Official links |
+| --- | --- |
+| Arduino Uno R3 | [Board reference and pinout](https://docs.arduino.cc/hardware/uno-rev3/) · [Getting started with the Uno R3](https://docs.arduino.cc/tutorials/uno-rev3/getting-started/) |
+| DFRobot DFPlayer Mini (DFR0299) | [Product page](https://www.dfrobot.com/product-1121.html) · [Module specs and troubleshooting](https://wiki.dfrobot.com/dfr0299) · [Arduino wiring, microSD setup, and code examples](https://wiki.dfrobot.com/dfr0299/docs/20906) · [DFRobot Arduino library](https://github.com/DFRobot/DFRobotDFPlayerMini) |
+
+The DFRobot documentation covers the DFR0299. If you're using an HW-247A,
+check the markings on your module and follow the [wiring for this sketch](#the-sketch-dfplayerserialino).
+
 Start the app by double-clicking `StartDFPlayerStudio.bat` (or run
 `python DFPlayerStudio.py`). It needs Python with Tk (included with the standard
 installer) and FFmpeg for conversion and audio extraction.
