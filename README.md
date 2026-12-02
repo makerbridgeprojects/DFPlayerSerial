@@ -164,3 +164,12 @@ arduino-cli upload --fqbn arduino:avr:uno -p COM5 .
 
 IRremote's decoded NEC address and command are normalized to the codes in the
 button table above.
+
+## Support and reporting
+
+- Use [GitHub Issues](https://github.com/makerbridgeprojects/DFPlayerSerial/issues) for bugs and feature requests. Include steps to reproduce the problem when you can.
+- Email [support@makerbridgeprojects.com](mailto:support@makerbridgeprojects.com) to report security issues or share sensitive details privately. Keep credentials, personal information, and private logs out of public issues.
+
+## License
+
+This project's code is available under the [MIT License](LICENSE). Third-party libraries and tools retain their own licenses.
